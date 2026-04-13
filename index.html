@@ -1,510 +1,661 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Digital Portfolio</title>
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- Bootstrap Icons -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ribca Asodu | Portfolio</title>
+  <meta name="description" content="Professional digital resume of Ribca Asodu, B.Tech CSE (RGUKT IIIT Nuzvid).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
-<body data-bs-spy="scroll" data-bs-target="#main-navbar">
+<body>
 
-    <!-- 3. Navigation & Navbar -->
-    <nav id="main-navbar" class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
-        <div class="container">
-            <a class="navbar-brand fw-bold" href="#home"><i class="bi bi-laptop me-2"></i>DevFolio</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
-                    <!-- Dropdown -->
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                            Portfolio
-                        </a>
-                        <ul class="dropdown-menu dropdown-menu-dark" aria-labelledby="navbarDropdown">
-                            <li><a class="dropdown-item" href="#projects">Projects</a></li>
-                            <li><a class="dropdown-item" href="#resume">Experience</a></li>
-                            <li><hr class="dropdown-divider"></li>
-                            <li><a class="dropdown-item" href="#gallery">Gallery</a></li>
-                        </ul>
-                    </li>
-                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-                </ul>
-            </div>
-        </div>
-    </nav>
-
-    <!-- 1. Home (Hero section) with responsive utilities -->
-    <section id="home" class="hero-section text-white d-flex align-items-center">
-        <div class="container-fluid text-center">
-            <div class="row justify-content-center">
-                <div class="col-12 col-md-10 col-lg-8 animate-fade-in">
-                    <h1 class="display-3 fw-bolder mb-3">Hello, I'm <span class="text-primary">Alex Doe</span></h1>
-                    <p class="lead mb-4">A Full-Stack Developer creating modern web experiences.</p>
-                    <!-- d-none d-md-block usage -->
-                    <p class="d-none d-md-block text-muted px-5 mb-5">I specialize in Bootstrap, JavaScript, and building accessible UI/UX designs. Check out my digital resume below to see my work and skills.</p>
-                    
-                    <a href="#projects" class="btn btn-primary btn-lg rounded-pill px-4 me-2 shadow-sm"><i class="bi bi-rocket-takeoff me-2"></i>View Work</a>
-                    <a href="#contact" class="btn btn-outline-light btn-lg rounded-pill px-4"><i class="bi bi-envelope me-2"></i>Contact Me</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 2. About Section using Grid System -->
-    <section id="about" class="py-5 bg-light">
-        <div class="container">
-            <div class="row g-4 align-items-center">
-                <!-- Order usage -->
-                <div class="col-12 col-lg-4 order-2 order-lg-1 text-center">
-                    <img src="https://placehold.co/400x400/212529/FFF?text=Avatar" alt="Profile" class="img-fluid rounded-circle img-thumbnail shadow-sm border-5 border-white">
-                </div>
-                <div class="col-12 col-lg-7 offset-lg-1 order-1 order-lg-2">
-                    <h2 class="mb-4 position-relative border-bottom pb-2">About Me</h2>
-                    <p>I am a passionate software engineer with 5 years of experience conceptualizing and building web applications. I love utilizing the grid system and Bootstrap components to create responsive masterpieces.</p>
-                    
-                    <div class="row g-3 mt-3">
-                        <div class="col-sm-6">
-                            <ul class="list-unstyled">
-                                <li><strong><i class="bi bi-caret-right-fill text-primary"></i> Phone:</strong> +123 456 7890</li>
-                                <li><strong><i class="bi bi-caret-right-fill text-primary"></i> City:</strong> San Francisco, CA</li>
-                            </ul>
-                        </div>
-                        <div class="col-sm-6">
-                            <ul class="list-unstyled">
-                                <li><strong><i class="bi bi-caret-right-fill text-primary"></i> Email:</strong> hello@example.com</li>
-                                <li><strong><i class="bi bi-caret-right-fill text-primary"></i> Freelance:</strong> Available</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="py-5">
-        <div class="container">
-            <div class="text-center mb-5">
-                <h2>My Skills</h2>
-                <div class="badge bg-primary text-wrap" style="width: 6rem;">Core Tech</div>
-            </div>
-            
-            <div class="row g-4">
-                <div class="col-md-6">
-                    <div class="card h-100 shadow-sm border-0">
-                        <div class="card-body">
-                            <h4 class="card-title mb-4"><i class="bi bi-code-slash text-primary me-2"></i>Development</h4>
-                            
-                            <!-- Progress Bars -->
-                            <div class="mb-3">
-                                <label class="fw-bold mb-1">HTML & CSS <span class="badge bg-success float-end">95%</span></label>
-                                <div class="progress" style="height: 10px;">
-                                    <div class="progress-bar progress-bar-striped progress-bar-animated bg-success" role="progressbar" style="width: 95%" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
-                                </div>
-                            </div>
-                            
-                            <div class="mb-3">
-                                <label class="fw-bold mb-1">JavaScript / jQuery <span class="badge bg-info float-end">85%</span></label>
-                                <div class="progress" style="height: 10px;">
-                                    <div class="progress-bar progress-bar-striped progress-bar-animated bg-info" role="progressbar" style="width: 85%" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-                                </div>
-                            </div>
-
-                            <div class="mb-3">
-                                <label class="fw-bold mb-1">Bootstrap 5 <span class="badge bg-warning text-dark float-end">90%</span></label>
-                                <div class="progress" style="height: 10px;">
-                                    <div class="progress-bar progress-bar-striped progress-bar-animated bg-warning" role="progressbar" style="width: 90%" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="col-md-6">
-                    <div class="card h-100 shadow-sm border-0">
-                        <div class="card-body">
-                            <h4 class="card-title mb-4"><i class="bi bi-tools text-primary me-2"></i>Soft Skills & Tools</h4>
-                            <div class="d-flex flex-wrap gap-2">
-                                <span class="badge rounded-pill bg-secondary fs-6 px-3 py-2">Git/GitHub</span>
-                                <span class="badge rounded-pill bg-secondary fs-6 px-3 py-2">Figma</span>
-                                <span class="badge rounded-pill bg-secondary fs-6 px-3 py-2">Agile</span>
-                                <span class="badge rounded-pill bg-secondary fs-6 px-3 py-2">Problem Solving</span>
-                                <span class="badge rounded-pill bg-secondary fs-6 px-3 py-2">UI/UX</span>
-                                <span class="badge rounded-pill bg-secondary fs-6 px-3 py-2">SEO</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="py-5 bg-light">
-        <div class="container">
-            <h2 class="text-center mb-5">Featured Projects</h2>
-            <div class="row g-4">
-                <!-- Card 1 -->
-                <div class="col-12 col-md-6 col-lg-4">
-                    <div class="card h-100 shadow dev-card">
-                        <img src="https://placehold.co/600x400/4CAF50/FFF?text=E-Commerce" class="card-img-top" alt="Project 1">
-                        <div class="card-body">
-                            <h5 class="card-title">E-Commerce Store</h5>
-                            <p class="card-text text-muted">A fully responsive digital storefront with cart functionality.</p>
-                        </div>
-                        <div class="card-footer bg-white border-0 pb-3">
-                            <button class="btn btn-outline-primary btn-sm view-project" data-title="E-Commerce Store" data-desc="A complex React and Bootstrap powered storefront that handles state management, cart validations, and payment gateway integration." data-img="https://placehold.co/600x400/4CAF50/FFF?text=E-Commerce">
-                                View Details <i class="bi bi-arrow-right"></i>
-                            </button>
-                        </div>
-                    </div>
-                </div>
-                <!-- Card 2 -->
-                <div class="col-12 col-md-6 col-lg-4">
-                    <div class="card h-100 shadow dev-card">
-                        <img src="https://placehold.co/600x400/2196F3/FFF?text=Dash UI" class="card-img-top" alt="Project 2">
-                        <div class="card-body">
-                            <h5 class="card-title">Admin Dashboard</h5>
-                            <p class="card-text text-muted">Data visualization dashboard built with Bootstrap charts.</p>
-                        </div>
-                        <div class="card-footer bg-white border-0 pb-3">
-                            <button class="btn btn-outline-primary btn-sm view-project" data-title="Admin Dashboard" data-desc="Real-world data visualization application. Implements jQuery data-tables, widgets, and dynamic theming variables." data-img="https://placehold.co/600x400/2196F3/FFF?text=Dash UI">
-                                View Details <i class="bi bi-arrow-right"></i>
-                            </button>
-                        </div>
-                    </div>
-                </div>
-                <!-- Card 3 -->
-                <div class="col-12 col-md-6 col-lg-4">
-                    <div class="card h-100 shadow dev-card">
-                        <img src="https://placehold.co/600x400/f44336/FFF?text=Landing+Page" class="card-img-top" alt="Project 3">
-                        <div class="card-body">
-                            <h5 class="card-title">SaaS Landing Page</h5>
-                            <p class="card-text text-muted">High-conversion landing page with custom CSS animations.</p>
-                        </div>
-                        <div class="card-footer bg-white border-0 pb-3">
-                            <button class="btn btn-outline-primary btn-sm view-project" data-title="SaaS Landing Page" data-desc="Optimized for speed and conversion. Heavily utilizes Bootstrap grid layout, scrollspy, and utility classes." data-img="https://placehold.co/600x400/f44336/FFF?text=Landing+Page">
-                                View Details <i class="bi bi-arrow-right"></i>
-                            </button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Experience & Education -->
-    <section id="resume" class="py-5">
-        <div class="container">
-            <div class="row g-5">
-                <div class="col-lg-6">
-                    <h3 class="mb-4"><i class="bi bi-briefcase me-2"></i>Experience</h3>
-                    <div class="table-responsive shadow-sm">
-                        <table class="table table-hover table-bordered align-middle bg-white mb-0">
-                            <thead class="table-dark">
-                                <tr>
-                                    <th>Role</th>
-                                    <th>Company</th>
-                                    <th>Years</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr>
-                                    <td class="fw-bold">Senior UI Developer</td>
-                                    <td>TechCorp Inc.</td>
-                                    <td>2021 - Present</td>
-                                </tr>
-                                <tr>
-                                    <td class="fw-bold">Frontend Engineer</td>
-                                    <td>WebSolutions LLC</td>
-                                    <td>2019 - 2021</td>
-                                </tr>
-                                <tr>
-                                    <td class="fw-bold">Junior Web Developer</td>
-                                    <td>Creative Studio</td>
-                                    <td>2018 - 2019</td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
-                </div>
-                
-                <div class="col-lg-6">
-                    <h3 class="mb-4"><i class="bi bi-mortarboard me-2"></i>Education</h3>
-                    <ul class="list-group shadow-sm">
-                        <li class="list-group-item d-flex justify-content-between align-items-start p-3">
-                            <div class="ms-2 me-auto">
-                                <div class="fw-bold">Master of Computer Science</div>
-                                Stanford University
-                            </div>
-                            <span class="badge bg-primary rounded-pill">2018</span>
-                        </li>
-                        <li class="list-group-item d-flex justify-content-between align-items-start p-3">
-                            <div class="ms-2 me-auto">
-                                <div class="fw-bold">Bachelor of Science in IT</div>
-                                University of California
-                            </div>
-                            <span class="badge bg-primary rounded-pill">2016</span>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Gallery (Carousel) & Interactive (Collapse) Section -->
-    <section id="gallery" class="py-5 bg-dark text-white">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-lg-6 mb-4 mb-lg-0">
-                    <h2 class="mb-4">Workspace Gallery</h2>
-                    <!-- Carousel -->
-                    <div id="workspaceCarousel" class="carousel slide carousel-fade shadow border border-secondary rounded" data-bs-ride="carousel">
-                        <div class="carousel-indicators">
-                            <button type="button" data-bs-target="#workspaceCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-                            <button type="button" data-bs-target="#workspaceCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
-                            <button type="button" data-bs-target="#workspaceCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
-                        </div>
-                        <div class="carousel-inner">
-                            <div class="carousel-item active">
-                                <img src="https://placehold.co/800x500/2C3E50/FFF?text=Desk+Setup" class="d-block w-100 rounded" alt="Desk">
-                                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
-                                    <h5>My Desk</h5>
-                                    <p>Where the magic happens.</p>
-                                </div>
-                            </div>
-                            <div class="carousel-item">
-                                <img src="https://placehold.co/800x500/34495E/FFF?text=Team+Collab" class="d-block w-100 rounded" alt="Team">
-                                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
-                                    <h5>Team Work</h5>
-                                    <p>Brainstorming new architectures.</p>
-                                </div>
-                            </div>
-                            <div class="carousel-item">
-                                <img src="https://placehold.co/800x500/1A252F/FFF?text=Hackathon" class="d-block w-100 rounded" alt="Hackathon">
-                                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
-                                    <h5>Hackathons</h5>
-                                    <p>Building prototypes in 24 hours.</p>
-                                </div>
-                            </div>
-                        </div>
-                        <button class="carousel-control-prev" type="button" data-bs-target="#workspaceCarousel" data-bs-slide="prev">
-                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Previous</span>
-                        </button>
-                        <button class="carousel-control-next" type="button" data-bs-target="#workspaceCarousel" data-bs-slide="next">
-                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Next</span>
-                        </button>
-                    </div>
-                </div>
-
-                <div class="col-lg-6 px-1 px-md-5">
-                    <!-- Collapse / Accordion -->
-                    <h3 class="mb-3">FAQ & Additional Info</h3>
-                    <div class="accordion" id="faqAccordion">
-                        <div class="accordion-item bg-transparent text-white border-secondary">
-                            <h2 class="accordion-header" id="headingOne">
-                                <button class="accordion-button bg-transparent text-white" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
-                                    Do you take freelance projects?
-                                </button>
-                            </h2>
-                            <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body">
-                                    Yes! I am currently available for short-term and long-term consulting. Feel free to use the contact form below.
-                                </div>
-                            </div>
-                        </div>
-                        <div class="accordion-item bg-transparent text-white border-secondary">
-                            <h2 class="accordion-header" id="headingTwo">
-                                <button class="accordion-button collapsed bg-transparent text-white" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
-                                    What is your preferred stack?
-                                </button>
-                            </h2>
-                            <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body">
-                                    I prefer the MERN stack with highly customized Bootstrap UI integrations and jQuery for lightweight interactive DOM manipulation.
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="mt-4">
-                        <button class="btn btn-outline-light me-2 custom-tooltip" data-bs-toggle="tooltip" data-bs-placement="top" title="Download my PDF resume">
-                            Hover for Tooltip
-                        </button>
-                        <button type="button" class="btn btn-info" data-bs-toggle="popover" title="Contact Notice" data-bs-content="Replies usually take 24-48 business hours.">
-                            Click for Popover
-                        </button>
-                    </div>
-                    
-                    <!-- Dynamic Alert Area -->
-                    <div id="alert-container" class="mt-3"></div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 5. Forms (User Inputs) -->
-    <section id="contact" class="py-5 bg-light">
-        <div class="container">
-            <div class="row justify-content-center">
-                <div class="col-lg-8">
-                    <div class="card shadow border-0">
-                        <div class="card-header bg-primary text-white text-center py-3">
-                            <h3 class="mb-0">Get In Touch</h3>
-                        </div>
-                        <div class="card-body p-4 p-md-5">
-                            
-                            <!-- Alert placed here -->
-                            <div class="alert alert-info alert-dismissible fade show" role="alert">
-                                <strong>Notice:</strong> Please fill out all required fields to submit!
-                                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
-                            </div>
-
-                            <form id="contactForm" class="needs-validation" novalidate>
-                                <div class="row g-3">
-                                    <!-- Text Input -->
-                                    <div class="col-md-6">
-                                        <label for="fullName" class="form-label">Full Name</label>
-                                        <div class="input-group has-validation">
-                                            <span class="input-group-text"><i class="bi bi-person"></i></span>
-                                            <input type="text" class="form-control" id="fullName" required>
-                                            <div class="invalid-feedback">Please enter your name.</div>
-                                            <div class="valid-feedback">Looks good!</div>
-                                        </div>
-                                    </div>
-                                    
-                                    <!-- Email Input -->
-                                    <div class="col-md-6">
-                                        <label for="email" class="form-label">Email Address</label>
-                                        <div class="input-group has-validation">
-                                            <span class="input-group-text"><i class="bi bi-envelope-at"></i></span>
-                                            <input type="email" class="form-control" id="email" required>
-                                            <div class="invalid-feedback">Please enter a valid email.</div>
-                                        </div>
-                                    </div>
-
-                                    <!-- Password Input -->
-                                    <div class="col-md-6">
-                                        <label for="code" class="form-label">Secret Access Code</label>
-                                        <input type="password" class="form-control" id="code" placeholder="Optional code">
-                                    </div>
-                                    
-                                    <!-- Select dropdown -->
-                                    <div class="col-md-6">
-                                        <label for="subject" class="form-label">Subject</label>
-                                        <select class="form-select" id="subject" required>
-                                            <option value="" selected disabled>Choose a subject...</option>
-                                            <option value="1">Job Opportunity</option>
-                                            <option value="2">Freelance Project</option>
-                                            <option value="3">Just Saying Hi!</option>
-                                        </select>
-                                        <div class="invalid-feedback">Please select a subject.</div>
-                                    </div>
-
-                                    <!-- Textarea -->
-                                    <div class="col-12">
-                                        <label for="message" class="form-label">Message</label>
-                                        <textarea class="form-control" id="message" rows="4" required></textarea>
-                                        <div class="invalid-feedback">Message cannot be empty.</div>
-                                    </div>
-
-                                    <!-- Radio Buttons -->
-                                    <div class="col-12 mt-4">
-                                        <label class="form-label d-block mb-2">Preferred Response Method</label>
-                                        <div class="form-check form-check-inline">
-                                            <input class="form-check-input" type="radio" name="responseMethod" id="radioEmail" value="email" checked>
-                                            <label class="form-check-label" for="radioEmail">Email</label>
-                                        </div>
-                                        <div class="form-check form-check-inline">
-                                            <input class="form-check-input" type="radio" name="responseMethod" id="radioPhone" value="phone">
-                                            <label class="form-check-label" for="radioPhone">Phone</label>
-                                        </div>
-                                    </div>
-
-                                    <!-- Checkboxes -->
-                                    <div class="col-12 mt-3">
-                                        <div class="form-check">
-                                            <input class="form-check-input" type="checkbox" id="newsletter">
-                                            <label class="form-check-label" for="newsletter">
-                                                Subscribe to my technical newsletter
-                                            </label>
-                                        </div>
-                                        <div class="form-check mb-3">
-                                            <input class="form-check-input" type="checkbox" id="terms" required>
-                                            <label class="form-check-label" for="terms">
-                                                I agree to the <a href="#">privacy policy</a>
-                                            </label>
-                                            <div class="invalid-feedback">You must agree before submitting.</div>
-                                        </div>
-                                    </div>
-                                    
-                                    <!-- Submit -->
-                                    <div class="col-12 text-end">
-                                        <button type="submit" class="btn btn-primary px-5"><i class="bi bi-send me-2"></i>Send Message</button>
-                                    </div>
-                                </div>
-                            </form>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="bg-dark text-white text-center py-4">
-        <div class="container">
-            <div class="mb-3">
-                <a href="#" class="text-white me-3 fs-4 hover-primary"><i class="bi bi-github"></i></a>
-                <a href="#" class="text-white me-3 fs-4 hover-primary"><i class="bi bi-linkedin"></i></a>
-                <a href="#" class="text-white me-3 fs-4 hover-primary"><i class="bi bi-twitter-x"></i></a>
-            </div>
-            <p class="mb-0 text-muted">&copy; 2026 Alex Doe. Created with Bootstrap 5.</p>
-        </div>
-    </footer>
-
-    <!-- Dynamic Modal System -->
-    <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalLabel" aria-hidden="true">
-        <div class="modal-dialog modal-lg modal-dialog-centered">
-            <div class="modal-content border-0 shadow">
-                <div class="modal-header bg-light">
-                    <h5 class="modal-title fw-bold" id="projectModalLabel">Project Details</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <div class="modal-body p-0">
-                    <img id="modalImg" src="" alt="Project Image" class="img-fluid w-100" style="max-height: 400px; object-fit: cover;">
-                    <div class="p-4">
-                        <h4 id="modalTitle" class="mb-3"></h4>
-                        <p id="modalDesc"></p>
-                    </div>
-                </div>
-                <div class="modal-footer bg-light">
-                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-                    <button type="button" class="btn btn-primary">Live Demo</button>
-                </div>
-            </div>
-        </div>
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg sticky-top navbar-dark" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="#home">
+        <span class="brand-dot"></span>Ribca Asodu
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">More</a>
+            <ul class="dropdown-menu dropdown-menu-dark">
+              <li><a class="dropdown-item" href="#education">Education</a></li>
+              <li><a class="dropdown-item" href="#contact">Contact</a></li>
+            </ul>
+          </li>
+          <li class="nav-item ms-lg-2">
+            <a class="btn btn-accent btn-sm px-3" href="#contact">Hire Me</a>
+          </li>
+        </ul>
+      </div>
     </div>
+  </nav>
 
-    <!-- Bootstrap JS (bundle includes Popper) -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-    
-    <!-- jQuery -->
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    
-    <!-- Custom JS -->
-    <script src="js/script.js"></script>
+  <!-- HERO -->
+  <header id="home" class="hero-section">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-glow"></div>
+    <div class="container position-relative">
+      <div class="row min-vh-100 align-items-center py-5">
+        <div class="col-12 col-lg-8">
+          <div class="hero-badge mb-4">
+            <span class="badge-dot"></span>
+            <span>Open to Internships & Collaborations</span>
+          </div>
+          <h1 class="hero-title">
+            Ribca<br>
+            <span class="hero-title-accent">Asodu</span>
+          </h1>
+          <p class="hero-sub">B.Tech CSE (2nd Year) &mdash; RGUKT IIIT Nuzvid</p>
+          <p class="hero-desc">Frontend-focused developer building clean, responsive interfaces. Passionate about web technologies, practical systems, and writing code that solves real problems.</p>
+          <div class="d-flex flex-wrap gap-3 mt-4">
+            <a href="#projects" class="btn btn-accent px-4 py-2">
+              <i class="bi bi-code-slash me-2"></i>View Projects
+            </a>
+            <a href="#contact" class="btn btn-outline-light px-4 py-2">
+              <i class="bi bi-envelope me-2"></i>Get in Touch
+            </a>
+          </div>
+          <div class="hero-stats row g-3 mt-5">
+            <div class="col-auto">
+              <div class="stat-chip">2 <span>Projects</span></div>
+            </div>
+            <div class="col-auto">
+              <div class="stat-chip">6+ <span>Tools</span></div>
+            </div>
+            <div class="col-auto">
+              <div class="stat-chip">100% <span>Responsive</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 d-none d-lg-flex justify-content-end">
+          <div class="hero-card-float">
+            <div class="hc-icon"><i class="bi bi-person-workspace"></i></div>
+            <div class="hc-title">Currently Building</div>
+            <div class="hc-sub">Vehicle Rental System</div>
+            <div class="hc-tags mt-2">
+              <span>HTML</span><span>CSS</span><span>Bootstrap</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <i class="bi bi-chevron-double-down"></i>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ABOUT -->
+    <section id="about" class="section-dark py-5">
+      <div class="container">
+        <div class="section-label">01 &mdash; About</div>
+        <div class="row g-5 align-items-center">
+          <div class="col-12 col-lg-5">
+            <h2 class="section-title">Who I Am</h2>
+            <p class="section-body">I'm Ribca Asodu, a Computer Science and Engineering student at RGUKT IIIT Nuzvid (B.Tech 2nd Year). I build structured, responsive web interfaces and enjoy working on practical projects that solve everyday problems.</p>
+            <div class="alert-dark-custom mt-4">
+              <i class="bi bi-lightning-charge-fill me-2 text-accent"></i>
+              <strong>Focus:</strong> Frontend fundamentals, clean UI structure, and consistent user experience.
+            </div>
+            <div class="mt-4 d-flex flex-wrap gap-2">
+              <span class="pill-tag">Problem Solver</span>
+              <span class="pill-tag">Fast Learner</span>
+              <span class="pill-tag">Team Player</span>
+              <span class="pill-tag">Detail Oriented</span>
+            </div>
+          </div>
+          <div class="col-12 col-lg-7">
+            <div class="row g-4">
+              <div class="col-12 col-md-6">
+                <div class="dark-card h-100">
+                  <div class="dark-card-icon"><i class="bi bi-code-square"></i></div>
+                  <h3>Technical Skills</h3>
+                  <ul>
+                    <li>Responsive layouts with Bootstrap grid</li>
+                    <li>HTML, CSS, Java, Python proficiency</li>
+                    <li>Git & GitHub version control</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-12 col-md-6">
+                <div class="dark-card h-100">
+                  <div class="dark-card-icon"><i class="bi bi-compass"></i></div>
+                  <h3>Focus Areas</h3>
+                  <div class="focus-grid">
+                    <div class="focus-item">Web UI</div>
+                    <div class="focus-item">Programming</div>
+                    <div class="focus-item">System Design</div>
+                    <div class="focus-item">UX Thinking</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section-darker py-5">
+      <div class="container">
+        <div class="section-label">02 &mdash; Skills</div>
+        <div class="d-flex flex-wrap justify-content-between align-items-start mb-5 gap-3">
+          <div>
+            <h2 class="section-title">Technical Stack</h2>
+            <p class="section-body mb-0">Core skills and tools used across coursework and projects.</p>
+          </div>
+          <div class="d-flex gap-2 flex-wrap">
+            <button class="btn btn-outline-light btn-sm toggle-skills">Toggle Skills</button>
+            <button class="btn btn-accent btn-sm" data-bs-toggle="popover" data-bs-title="Dev Tip"
+              data-bs-content="Master the fundamentals first — frameworks are just tools on top of solid foundations."
+              data-bs-trigger="click">
+              <i class="bi bi-lightbulb me-1"></i>Tip
+            </button>
+          </div>
+        </div>
+
+        <div id="skillWrap" class="row g-4">
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="dark-card h-100">
+              <div class="dark-card-icon"><i class="bi bi-terminal"></i></div>
+              <h3>Core Languages</h3>
+              <div class="skill-item">
+                <div class="d-flex justify-content-between mb-1">
+                  <span>HTML</span><span class="text-accent">90%</span>
+                </div>
+                <div class="progress skill-bar mb-3">
+                  <div class="progress-bar" style="width:90%" data-width="90"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="d-flex justify-content-between mb-1">
+                  <span>CSS</span><span class="text-accent">85%</span>
+                </div>
+                <div class="progress skill-bar mb-3">
+                  <div class="progress-bar bar-green" style="width:85%" data-width="85"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="d-flex justify-content-between mb-1">
+                  <span>Java</span><span class="text-accent">78%</span>
+                </div>
+                <div class="progress skill-bar mb-3">
+                  <div class="progress-bar bar-orange" style="width:78%" data-width="78"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="d-flex justify-content-between mb-1">
+                  <span>Python</span><span class="text-accent">75%</span>
+                </div>
+                <div class="progress skill-bar">
+                  <div class="progress-bar bar-cyan" style="width:75%" data-width="75"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="dark-card h-100">
+              <div class="dark-card-icon"><i class="bi bi-tools"></i></div>
+              <h3>Tools & Workflow</h3>
+              <div class="tools-grid mt-3">
+                <div class="tool-badge" data-bs-toggle="tooltip" data-bs-title="Version control & collaboration">
+                  <i class="bi bi-github"></i> Git & GitHub
+                </div>
+                <div class="tool-badge">
+                  <i class="bi bi-code-slash"></i> VS Code
+                </div>
+                <div class="tool-badge">
+                  <i class="bi bi-bootstrap"></i> Bootstrap
+                </div>
+                <div class="tool-badge">
+                  <i class="bi bi-phone"></i> Responsive UI
+                </div>
+                <div class="tool-badge">
+                  <i class="bi bi-braces"></i> jQuery
+                </div>
+                <div class="tool-badge">
+                  <i class="bi bi-filetype-html"></i> HTML5/CSS3
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-4">
+            <div class="dark-card h-100">
+              <div class="dark-card-icon"><i class="bi bi-stars"></i></div>
+              <h3>Strengths</h3>
+              <div class="strength-list mt-3">
+                <div class="strength-item">
+                  <i class="bi bi-check-circle-fill text-accent"></i>
+                  <span>Clear communication & documentation</span>
+                </div>
+                <div class="strength-item">
+                  <i class="bi bi-check-circle-fill text-accent"></i>
+                  <span>Consistent problem-solving mindset</span>
+                </div>
+                <div class="strength-item">
+                  <i class="bi bi-check-circle-fill text-accent"></i>
+                  <span>Team collaboration in academic work</span>
+                </div>
+                <div class="strength-item">
+                  <i class="bi bi-check-circle-fill text-accent"></i>
+                  <span>Fast learning and iteration</span>
+                </div>
+                <div class="strength-item">
+                  <i class="bi bi-check-circle-fill text-accent"></i>
+                  <span>Attention to design detail</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section-dark py-5">
+      <div class="container">
+        <div class="section-label">03 &mdash; Projects</div>
+        <h2 class="section-title mb-2">What I've Built</h2>
+        <p class="section-body mb-5">Hands-on projects built during coursework and independent study.</p>
+        <div class="row g-4 justify-content-center">
+
+          <!-- Vehicle Rental System -->
+          <div class="col-12 col-md-6 col-lg-5">
+            <div class="project-card">
+              <div class="project-card-header vrs-header">
+                <div class="project-icon"><i class="bi bi-car-front-fill"></i></div>
+                <div class="project-number">01</div>
+              </div>
+              <div class="project-card-body">
+                <div class="d-flex align-items-center gap-2 mb-2">
+                  <span class="project-status">Live Project</span>
+                </div>
+                <h3>Vehicle Rental System</h3>
+                <p>A full web-based vehicle rental platform that allows users to browse available vehicles, make bookings, and manage rental history. Admins can add vehicles, set pricing, and track reservations.</p>
+                <div class="project-tags mt-3">
+                  <span>HTML</span><span>CSS</span><span>Bootstrap</span><span>JavaScript</span><span>jQuery</span>
+                </div>
+                <div class="project-features mt-3">
+                  <div class="pf-item"><i class="bi bi-check2"></i> Vehicle browse & filter</div>
+                  <div class="pf-item"><i class="bi bi-check2"></i> Booking form with validation</div>
+                  <div class="pf-item"><i class="bi bi-check2"></i> Admin dashboard panel</div>
+                  <div class="pf-item"><i class="bi bi-check2"></i> Fully responsive layout</div>
+                </div>
+                <div class="mt-4 d-flex gap-2">
+                  <button class="btn btn-accent btn-sm project-launcher"
+                    data-project-title="Vehicle Rental System"
+                    data-project-desc="A complete vehicle rental web application. Users can browse cars, bikes, and trucks by category, check availability, fill out a booking form with date range and driver details, and receive a confirmation. The admin side allows vehicle management, pricing control, and booking status updates. Built with Bootstrap grid, jQuery event handling, and custom CSS animations.">
+                    <i class="bi bi-eye me-1"></i>View Details
+                  </button>
+                  <a href="https://github.com/" target="_blank" class="btn btn-outline-light btn-sm">
+                    <i class="bi bi-github me-1"></i>GitHub
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Portfolio Website -->
+          <div class="col-12 col-md-6 col-lg-5">
+            <div class="project-card">
+              <div class="project-card-header portfolio-header">
+                <div class="project-icon"><i class="bi bi-person-badge-fill"></i></div>
+                <div class="project-number">02</div>
+              </div>
+              <div class="project-card-body">
+                <div class="d-flex align-items-center gap-2 mb-2">
+                  <span class="project-status">Completed</span>
+                </div>
+                <h3>Digital Resume / Portfolio</h3>
+                <p>This portfolio website — a responsive, professional digital resume built using Bootstrap 5, jQuery, and custom CSS. Includes interactive components, skill visualizations, and a working contact form.</p>
+                <div class="project-tags mt-3">
+                  <span>Bootstrap 5</span><span>jQuery</span><span>CSS3</span><span>Responsive</span>
+                </div>
+                <div class="project-features mt-3">
+                  <div class="pf-item"><i class="bi bi-check2"></i> Bootstrap grid layout</div>
+                  <div class="pf-item"><i class="bi bi-check2"></i> Modal, carousel, accordion</div>
+                  <div class="pf-item"><i class="bi bi-check2"></i> jQuery interactions</div>
+                  <div class="pf-item"><i class="bi bi-check2"></i> Form validation</div>
+                </div>
+                <div class="mt-4 d-flex gap-2">
+                  <button class="btn btn-accent btn-sm project-launcher"
+                    data-project-title="Digital Resume / Portfolio"
+                    data-project-desc="A professional digital resume website built as a LAB-10 submission. Features Bootstrap 5 responsive grid, navbar with dropdown and collapse, cards, badges, modals, tooltips, popovers, accordion, jQuery event handling, and a multi-field contact form with validation states. Hosted on GitHub.">
+                    <i class="bi bi-eye me-1"></i>View Details
+                  </button>
+                  <a href="https://github.com/" target="_blank" class="btn btn-outline-light btn-sm">
+                    <i class="bi bi-github me-1"></i>GitHub
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section-darker py-5">
+      <div class="container">
+        <div class="section-label">04 &mdash; Education</div>
+        <h2 class="section-title mb-5">Journey</h2>
+        <div class="row g-5">
+          <div class="col-12 col-xl-7">
+            <div class="table-responsive">
+              <table class="table dark-table">
+                <thead>
+                  <tr>
+                    <th>Year</th>
+                    <th>Type</th>
+                    <th>Details</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>2024 – Present</td>
+                    <td>Education</td>
+                    <td>B.Tech CSE (2nd Year), RGUKT IIIT Nuzvid</td>
+                    <td><span class="status-badge pursuing">Pursuing</span></td>
+                  </tr>
+                  <tr>
+                    <td>2025</td>
+                    <td>Project</td>
+                    <td>Vehicle Rental System — Web App</td>
+                    <td><span class="status-badge completed">Completed</span></td>
+                  </tr>
+                  <tr>
+                    <td>2025</td>
+                    <td>Lab Work</td>
+                    <td>Digital Resume with Bootstrap & jQuery (LAB-10)</td>
+                    <td><span class="status-badge completed">Completed</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="col-12 col-xl-5">
+            <div class="timeline">
+              <div class="tl-item">
+                <div class="tl-dot"></div>
+                <div class="tl-content">
+                  <div class="tl-year">2024</div>
+                  <div class="tl-title">Started B.Tech at RGUKT</div>
+                  <div class="tl-desc">Began Computer Science & Engineering at RGUKT IIIT Nuzvid.</div>
+                </div>
+              </div>
+              <div class="tl-item">
+                <div class="tl-dot active"></div>
+                <div class="tl-content">
+                  <div class="tl-year">2025</div>
+                  <div class="tl-title">Vehicle Rental System</div>
+                  <div class="tl-desc">Designed and developed a full vehicle rental web platform.</div>
+                </div>
+              </div>
+              <div class="tl-item">
+                <div class="tl-dot active"></div>
+                <div class="tl-content">
+                  <div class="tl-year">Now</div>
+                  <div class="tl-title">2nd Year — Growing Fast</div>
+                  <div class="tl-desc">Deepening web skills, exploring backend, open to internships.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE -->
+    <section id="interactive" class="section-dark py-5">
+      <div class="container">
+        <div class="section-label">05 &mdash; Interactive</div>
+        <h2 class="section-title mb-5">Bootstrap Components Demo</h2>
+        <div class="row g-4">
+          <div class="col-12 col-lg-5">
+            <div class="dark-card mb-4">
+              <h3 class="mb-3">Collapse Demo</h3>
+              <button class="btn btn-accent" data-bs-toggle="collapse" data-bs-target="#extraInfo">
+                <i class="bi bi-chevron-down me-1"></i>Toggle Info
+              </button>
+              <div class="collapse mt-3" id="extraInfo">
+                <div class="collapse-inner">
+                  This is a Bootstrap collapse component — content shown/hidden with a single click. Used throughout the portfolio for expandable sections.
+                </div>
+              </div>
+            </div>
+            <div class="dark-card">
+              <h3 class="mb-3">jQuery Interaction</h3>
+              <button class="btn btn-outline-light hover-btn">
+                <i class="bi bi-cursor me-1"></i>Hover Over Me
+              </button>
+              <div id="hoverNote" class="hover-alert mt-3 d-none">
+                <i class="bi bi-stars me-2"></i>jQuery hover event triggered this message!
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-lg-7">
+            <div class="accordion dark-accordion" id="faq">
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#a1">
+                    Why Bootstrap for this project?
+                  </button>
+                </h2>
+                <div id="a1" class="accordion-collapse collapse show" data-bs-parent="#faq">
+                  <div class="accordion-body">Bootstrap provides a responsive 12-column grid, pre-built components, and utility classes — saving development time while ensuring cross-device compatibility.</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#a2">
+                    Where is jQuery used in this portfolio?
+                  </button>
+                </h2>
+                <div id="a2" class="accordion-collapse collapse" data-bs-parent="#faq">
+                  <div class="accordion-body">jQuery handles click events for skill toggle, modal launching with dynamic content injection, hover effects, and form submission feedback.</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#a3">
+                    What makes the Vehicle Rental System unique?
+                  </button>
+                </h2>
+                <div id="a3" class="accordion-collapse collapse" data-bs-parent="#faq">
+                  <div class="accordion-body">It provides a complete end-to-end workflow: browse vehicles, filter by type, fill a booking form, and confirm a reservation — all in a clean responsive interface.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section-darker py-5">
+      <div class="container">
+        <div class="section-label">06 &mdash; Contact</div>
+        <div class="row g-5">
+          <div class="col-12 col-lg-5">
+            <h2 class="section-title">Let's Connect</h2>
+            <p class="section-body">Reach out for internships, collaborations, or academic projects. Always open to learning opportunities.</p>
+            <div class="contact-info mt-4">
+              <div class="ci-item">
+                <div class="ci-icon"><i class="bi bi-mortarboard-fill"></i></div>
+                <div>
+                  <div class="ci-label">College</div>
+                  <div class="ci-val">RGUKT IIIT Nuzvid, CSE</div>
+                </div>
+              </div>
+              <div class="ci-item">
+                <div class="ci-icon"><i class="bi bi-geo-alt-fill"></i></div>
+                <div>
+                  <div class="ci-label">Location</div>
+                  <div class="ci-val">India</div>
+                </div>
+              </div>
+              <div class="ci-item">
+                <div class="ci-icon"><i class="bi bi-person-badge-fill"></i></div>
+                <div>
+                  <div class="ci-label">Status</div>
+                  <div class="ci-val">Open to Internships</div>
+                </div>
+              </div>
+            </div>
+            <div class="social-links mt-4">
+              <a href="https://github.com/" target="_blank" rel="noopener" class="social-btn">
+                <i class="bi bi-github"></i>
+              </a>
+              <a href="https://linkedin.com/" target="_blank" rel="noopener" class="social-btn">
+                <i class="bi bi-linkedin"></i>
+              </a>
+              <a href="mailto:ribca@example.com" class="social-btn">
+                <i class="bi bi-envelope-fill"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-7">
+            <form id="contactForm" class="dark-card">
+              <div class="row g-3">
+                <div class="col-12 col-md-6">
+                  <label class="form-label" for="name">Full Name</label>
+                  <input id="name" class="form-control dark-input is-valid" type="text" value="Ribca Asodu">
+                </div>
+                <div class="col-12 col-md-6">
+                  <label class="form-label" for="email">Email Address</label>
+                  <input id="email" class="form-control dark-input" type="email" placeholder="you@example.com">
+                </div>
+                <div class="col-12 col-md-6">
+                  <label class="form-label" for="subject">Subject</label>
+                  <select id="subject" class="form-select dark-input">
+                    <option>Internship Opportunity</option>
+                    <option>Collaboration</option>
+                    <option>Academic Project</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+                <div class="col-12 col-md-6">
+                  <label class="form-label">Preferred Contact</label>
+                  <div class="d-flex gap-3 mt-1">
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="mode" id="mode1" checked>
+                      <label class="form-check-label" for="mode1">Email</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="mode" id="mode2">
+                      <label class="form-check-label" for="mode2">LinkedIn</label>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="message">Message</label>
+                  <textarea id="message" class="form-control dark-input" rows="4" placeholder="Write your message here..."></textarea>
+                </div>
+                <div class="col-12">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="agree" checked>
+                    <label class="form-check-label" for="agree">Send me project updates and opportunities</label>
+                  </div>
+                </div>
+                <div class="col-12 d-flex gap-2 flex-wrap">
+                  <button class="btn btn-accent px-4" type="submit">
+                    <i class="bi bi-send me-2"></i>Send Message
+                  </button>
+                  <button class="btn btn-outline-light px-4" type="button" id="thanksBtn">
+                    <i class="bi bi-window me-2"></i>Demo Modal
+                  </button>
+                </div>
+                <div class="col-12">
+                  <div id="formMsg" class="form-success d-none">
+                    <i class="bi bi-check-circle-fill me-2"></i>Message sent successfully! I'll get back to you soon.
+                  </div>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+      <div>
+        <span class="footer-brand">Ribca Asodu</span>
+        <span class="footer-copy">&nbsp;&mdash;&nbsp;&copy; 2025. All rights reserved.</span>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PROJECT MODAL -->
+  <div class="modal fade" id="projectModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content dark-modal">
+        <div class="modal-header">
+          <h2 class="modal-title fs-5" id="projectModalLabel">Project Details</h2>
+          <button class="btn-close btn-close-white" data-bs-dismiss="modal" type="button"></button>
+        </div>
+        <div class="modal-body" id="projectModalText">Loading...</div>
+        <div class="modal-footer">
+          <button class="btn btn-outline-light btn-sm" data-bs-dismiss="modal">Close</button>
+          <a href="https://github.com/" target="_blank" class="btn btn-accent btn-sm">
+            <i class="bi bi-github me-1"></i>View on GitHub
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- THANKS MODAL -->
+  <div class="modal fade" id="thanksModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content dark-modal">
+        <div class="modal-header">
+          <h2 class="modal-title fs-5">
+            <i class="bi bi-stars me-2 text-accent"></i>Bootstrap + jQuery
+          </h2>
+          <button class="btn-close btn-close-white" data-bs-dismiss="modal" type="button"></button>
+        </div>
+        <div class="modal-body">
+          This modal is triggered programmatically via <strong>jQuery</strong>'s <code>.modal('show')</code> method — demonstrating JavaScript-driven Bootstrap component control without needing a data attribute trigger.
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-accent btn-sm" data-bs-dismiss="modal">Got it!</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="js/script.js"></script>
 </body>
 </html>
